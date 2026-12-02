@@ -22,7 +22,7 @@
 <body><main>
 <header><h1>Rateb | راتب</h1>
 <nav id="nav"><a href="#ar">العربية</a><a href="#fr">Français</a><a href="#en">English</a></nav></header>
-<p><small>2026-11-16 · v1</small></p>
+<p><small>2026-12-02 · v3</small></p>
 
 <!-- ======================= العربية ======================= -->
 <section id="ar" lang="ar" dir="rtl">
@@ -30,45 +30,58 @@
 <p>تطبيق «راتب» أداة لحساب الأجور وللمالية الشخصية. نشرح هنا بوضوح ما الذي يبقى على هاتفك، وما الذي يُرسل ولماذا.</p>
 
 <h2>1. من نحن</h2>
-<p>المسؤول عن المعالجة: <b>Khalid Foullan</b>، Agadir, Morocco. للتواصل: <b>k.foullan@gmail.com</b>. التصريح لدى اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي (CNDP) بموجب القانون 09-08: رقم <b>declaration in progress / en cours / قيد التصريح</b>.</p>
+<p>المسؤول عن المعالجة: <b>Khalid Foullan</b>، Agadir, Morocco. للتواصل: <b>celiareem7@gmail.com</b>.</p>
 
 <h2>2. ما يبقى على هاتفك فقط (وضع الضيف)</h2>
-<p>إذا استعملت التطبيق دون حساب، فإن كل ما تدخله — الهيئة والدرجة والرتبة، الأجرة، العمليات والميزانية، الأصول والالتزامات والأهداف، سجل الحسابات والإعدادات — يُحفظ <b>على جهازك فقط</b> ولا يُرسل إلينا. يمكنك تصديره في ملف أو حذفه في أي وقت من «الملف والإعدادات».</p>
+<p>إذا استعملت التطبيق دون حساب، فإن كل ما تدخله — الهيئة والدرجة والرتبة، الأجرة، العمليات والميزانية، الأصول والالتزامات والأهداف، سجل الحسابات والإعدادات — يُحفظ <b>على جهازك فقط</b> (وفي نسخة الويب: في تخزين المتصفح لديك) ولا يُرسل إلينا. يمكنك تصديره في ملف أو حذفه في أي وقت من «الملف والإعدادات».</p>
 
 <h2>3. الحساب والنسخة الاحتياطية السحابية (اختياري)</h2>
 <ul>
 <li>عند إنشاء حساب (بريد وكلمة مرور أو حساب Google) نحفظ <b>بريدك الإلكتروني</b> ومعرّف الحساب، وكذلك اسمك إن وفّره Google. تُدار هذه الخدمة عبر <b>Google Firebase</b>.</li>
-<li>النسخة الاحتياطية <b>تُشفَّر على هاتفك</b> (AES-256-GCM) بعبارة سر تختارها أنت، ثم يُرفع النص المشفر فقط. <b>لا نملك عبارة السر ولا يمكننا قراءة بياناتك المالية</b>، وإذا فقدتها لا يمكن استرجاع النسخة.</li>
+<li>النسخة الاحتياطية <b>تُشفَّر</b> (AES-256-GCM) قبل رفعها وتُربط بحسابك: يكفي تسجيل الدخول لاسترجاعها على أي جهاز. مفتاح التشفير مشتق من معرّف حسابك، لذلك فهو يحمي البيانات أثناء النقل والتخزين لكنه لا يمنع مزوّد الخدمة تقنياً من الوصول إليها. لا نقرأ بياناتك ولا نبيعها.</li>
 <li>تُخزَّن النسخة في خوادم Google (المنطقة: Europe (eur3)).</li>
 </ul>
 
 <h2>4. الإعلانات</h2>
 <ul>
-<li>في تطبيق الهاتف نعرض إعلانات <b>Google AdMob</b> في شاشات الاستكشاف فقط (الرئيسية، المجالات، مكتبة الحاسبات). <b>لا تظهر أبداً</b> في شاشات الأجرة أو الميزانية أو الوضع المالي أو الإعدادات أو الحاسبات.</li>
-<li>تجمع Google عبر هذه الإعلانات معطيات تقنية مثل معرّف الإعلانات وعنوان IP والموقع التقريبي وبيانات الاستعمال. <b>لا نمرّر أي معطى مالي أو شخصي من تطبيقنا</b> إلى الإعلانات.</li>
-<li>حيث يلزم القانون نطلب موافقتك عبر نافذة الموافقة، ويمكنك تغيير اختيارك في «الإعدادات ← الإعلانات» أو إيقاف الإعلانات هناك. تحتاج الإعلانات إلى الإنترنت ولا تظهر دونه.</li>
+<li>في تطبيق الهاتف نعرض إعلانات <b>Google AdMob</b>: لافتة في أسفل <b>معظم الشاشات</b> (ومنها شاشات النتائج)، <b>ما عدا «الإعدادات» و«الحساب»</b> حيث تُدار بياناتك ونسختك الاحتياطية وخيارات الخصوصية. وقد تظهر إعلانات بملء الشاشة بعد بعض الإجراءات (مثل العودة من الحاسبات أو بعد تصدير تقرير)، بحدّ أقصى يومي وفاصل زمني بين إعلانين. ويمكنك اختيارياً مشاهدة فيديو مكافأة يوقف الإعلانات بملء الشاشة لمدة 6 ساعات.</li>
+<li>تجمع Google عبر هذه الإعلانات معطيات تقنية مثل معرّف الإعلانات وعنوان IP والموقع التقريبي وبيانات الاستعمال. <b>لا نمرّر أي معطى مالي أو شخصي من تطبيقنا</b> (راتب، ميزانية، ملف شخصي) إلى الإعلانات.</li>
+<li>في المناطق التي تشترط الموافقة (الاتحاد الأوروبي والمملكة المتحدة) تظهر لك نافذة اختيار من Google. وخارجها قد تكون الإعلانات مخصّصة بحسب إعدادات حساب Google على جهازك. يمكنك مراجعة خياراتك من «الإعدادات ← الإعلانات» ومن إعدادات أندرويد (Google ← الإعلانات) لإعادة تعيين معرّف الإعلانات أو إيقاف التخصيص. تحتاج الإعلانات إلى الإنترنت ولا تظهر دونه.</li>
 <li>قد تعرض نسخة الويب، إن فُعّلت، إعلانات Google AdSense بعد موافقتك فقط.</li>
 </ul>
 
-<h2>5. ما لا نفعله</h2>
-<ul><li>لا نبيع بياناتك. لا أدوات تحليل أو تتبّع أخرى (تحليلات Firebase مُعطّلة). لا نشارك بياناتك مع أي جهة سوى مزوّدي الخدمة المذكورين (Google Firebase وAdMob).</li></ul>
+<h2>5. خدمات أخرى يتصل بها التطبيق</h2>
+<ul>
+<li>أسعار الصرف تُجلب من <span dir="ltr">open.er-api.com</span>، وأسعار الذهب والفضة من <span dir="ltr">api.gold-api.com</span>، وعناوين المدونة من <span dir="ltr">rateb.ma</span>. تُرسَل هذه الطلبات من جهازك، ويرى مزوّدو هذه الخدمات عنوان IP ووقت الطلب فقط، <b>ولا نرسل إليهم أي معطى من بياناتك</b>.</li>
+<li>عند اختيار الدخول بحساب Google في نسخة الويب، يُحمَّل سكربت Google لتسجيل الدخول (Google Identity Services).</li>
+</ul>
 
-<h2>6. حقوقك</h2>
-<p>وفق القانون 09-08 (وكذلك اللائحة الأوروبية GDPR إن كنت في الاتحاد الأوروبي) لك الحق في الإخبار والولوج والتصحيح والاعتراض والحذف. يمكنك حذف حسابك ونسختك السحابية مباشرة من التطبيق: <b>الإعدادات ← الحساب ← حذف الحساب والنسخة السحابية</b>، أو بمراسلتنا على k.foullan@gmail.com. تعليمات الحذف: https://celiareem7-lab.github.io/rateb-legal/delete-account.html. يحق لك أيضاً تقديم شكاية إلى CNDP.</p>
+<h2>6. الأذونات (Android)</h2>
+<ul>
+<li>يطلب التطبيق: الإنترنت، وحالة الشبكة، والإشعارات (اختيارية، لتذكيرات تُنشأ على جهازك ولا تُرسل إلى أي خادم)، والبصمة (اختيارية، لقفل التطبيق؛ يتحقق منها نظام أندرويد ولا نصل إليها أبداً)، ومعرّف الإعلانات الذي تستعمله مكتبة AdMob (انظر قسم الإعلانات). <b>لا يطلب</b> الموقع ولا جهات الاتصال ولا الكاميرا ولا الميكروفون.</li>
+<li>زر «إرسال ملاحظة» يفتح تطبيق البريد لديك لمراسلة celiareem7@gmail.com: لا يُرسل شيء إلا إذا أرسلته أنت.</li>
+<li>النسخ الاحتياطي التلقائي لأندرويد (Google Drive) معطّل: بياناتك لا تُنسخ إلى سحابة Google إلا إذا فعّلت بنفسك النسخة السحابية المشفّرة عبر حسابك.</li>
+</ul>
 
-<h2>7. مدة الاحتفاظ</h2>
+<h2>7. ما لا نفعله</h2>
+<ul><li>لا نبيع بياناتك. لا نستعمل أدوات تحليل أو تتبّع خاصة بنا (تحليلات Firebase مُعطّلة). لا نشارك بياناتك مع أي جهة سوى المزوّدين المذكورين أعلاه (Google Firebase وAdMob).</li></ul>
+
+<h2>8. حقوقك</h2>
+<p>وفق القانون 09-08 (وكذلك اللائحة الأوروبية GDPR إن كنت في الاتحاد الأوروبي) لك الحق في الإخبار والولوج والتصحيح والاعتراض والحذف. يمكنك حذف حسابك ونسختك السحابية مباشرة من التطبيق: <b>الإعدادات ← الحساب ← حذف الحساب والنسخة السحابية</b>، أو بمراسلتنا على celiareem7@gmail.com. تعليمات الحذف: <a href="https://rateb.ma/legal/delete-account.html">https://rateb.ma/legal/delete-account.html</a>. يحق لك أيضاً تقديم شكاية إلى اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي (CNDP).</p>
+
+<h2>9. مدة الاحتفاظ</h2>
 <p>نحتفظ بالحساب والنسخة المشفرة إلى أن تحذفهما. عند حذف الحساب تُحذف النسخة السحابية فوراً. بياناتك على هاتفك تبقى لديك ولا تتأثر.</p>
 
-<h2>8. الأمان</h2>
+<h2>10. الأمان</h2>
 <p>الاتصال مشفر (HTTPS). النسخة مشفرة على الجهاز قبل الرفع. قواعد قاعدة البيانات تسمح لكل مستخدم بالوصول إلى نسخته فقط.</p>
 
-<h2>9. الأطفال</h2>
-<p>التطبيق غير موجّه لمن هم دون 16 سنة، ولا نجمع عمداً بيانات عنهم.</p>
+<h2>11. الأطفال</h2>
+<p>التطبيق موجّه لمن هم 18 سنة فأكثر، ولا نجمع عمداً بيانات عن القاصرين.</p>
 
-<h2>10. تنبيه مهم حول الحسابات</h2>
-<div class="note">الأرقام تقديرية وتعتمد على جداول مأخوذة من حاسبة منشورة على الأنترنت وليست مصدراً رسمياً؛ نتائج القطاع الخاص مبنية على مصادر رسمية لسنة 2025. تحقق دائماً من بيان أجرتك. التطبيق لا يقدّم نصيحة مالية أو قانونية أو دينية (الزكاة).</div>
+<h2>12. تنبيه مهم حول الحسابات</h2>
+<div class="note">«راتب» تطبيق مستقل غير تابع لأي جهة حكومية. الأرقام تقديرية وليست وثيقة رسمية، وتعتمد على قواعد سنة 2026 المبيّنة مع مراجعها الرسمية في <a href="sources.html#ar">صفحة المصادر وإخلاء المسؤولية</a>. جداول أجور القطاع العام نُقلت من محاكٍ غير رسمي يستند، بحسب علمنا، إلى معطيات رسمية منشورة، فتحقّق منها عبر المحاكي الرسمي. تحقق دائماً من بيان أجرتك. التطبيق لا يقدّم نصيحة مالية أو قانونية أو دينية (الزكاة).</div>
 
-<h2>11. التعديلات</h2>
+<h2>13. التعديلات</h2>
 <p>قد نعدّل هذه السياسة؛ سنحدّث التاريخ أعلاه ونُعلمك داخل التطبيق عند أي تغيير جوهري.</p>
 </section>
 
@@ -78,45 +91,58 @@
 <p>Rateb est un outil de calcul de salaire et de finances personnelles. Voici, simplement, ce qui reste sur votre téléphone, ce qui est envoyé et pourquoi.</p>
 
 <h2>1. Qui sommes-nous</h2>
-<p>Responsable du traitement : <b>Khalid Foullan</b>, Agadir, Morocco. Contact : <b>k.foullan@gmail.com</b>. Déclaration auprès de la CNDP (loi 09-08) : n° <b>declaration in progress / en cours / قيد التصريح</b>.</p>
+<p>Responsable du traitement : <b>Khalid Foullan</b>, Agadir, Morocco. Contact : <b>celiareem7@gmail.com</b>.</p>
 
 <h2>2. Ce qui reste uniquement sur votre téléphone (mode invité)</h2>
-<p>Sans compte, tout ce que vous saisissez — corps, grade, échelon, salaire, opérations et budget, actifs, passifs et objectifs, historique de calculs, réglages — est enregistré <b>sur votre appareil uniquement</b> et ne nous est pas envoyé. Vous pouvez l’exporter dans un fichier ou l’effacer à tout moment (Profil et paramètres).</p>
+<p>Sans compte, tout ce que vous saisissez — corps, grade, échelon, salaire, opérations et budget, actifs, passifs et objectifs, historique de calculs, réglages — est enregistré <b>sur votre appareil uniquement</b> (et, dans la version web, dans le stockage de votre navigateur) et ne nous est pas envoyé. Vous pouvez l’exporter dans un fichier ou l’effacer à tout moment (Profil et paramètres).</p>
 
 <h2>3. Compte et sauvegarde cloud (facultatifs)</h2>
 <ul>
 <li>À la création d’un compte (e-mail et mot de passe, ou compte Google) nous conservons votre <b>adresse e-mail</b>, un identifiant de compte et, si Google le fournit, votre nom. Ce service est opéré par <b>Google Firebase</b>.</li>
-<li>La sauvegarde est <b>chiffrée sur votre téléphone</b> (AES-256-GCM) avec une phrase secrète que vous choisissez ; seul le texte chiffré est envoyé. <b>Nous n’avons pas votre phrase secrète et ne pouvons pas lire vos données financières.</b> Si vous la perdez, la sauvegarde est irrécupérable.</li>
+<li>La sauvegarde est <b>chiffrée</b> (AES-256-GCM) avant l’envoi et rattachée à votre compte : il suffit d’être connecté pour la retrouver sur n’importe quel appareil. La clé est dérivée de l’identifiant de votre compte : elle protège les données en transit et au repos mais n’empêche pas techniquement le fournisseur d’hébergement d’y accéder. Nous ne lisons ni ne vendons vos données.</li>
 <li>La sauvegarde est stockée sur les serveurs de Google (région : Europe (eur3)).</li>
 </ul>
 
 <h2>4. Publicités</h2>
 <ul>
-<li>Dans l’application mobile, nous affichons des publicités <b>Google AdMob</b> uniquement sur les écrans de découverte (accueil, domaines, bibliothèque de calculateurs). Elles <b>n’apparaissent jamais</b> sur les écrans salaire, budget, aperçu financier, paramètres ou calculateurs.</li>
-<li>Google collecte via ces publicités des données techniques (identifiant publicitaire, adresse IP, localisation approximative, données d’usage). <b>Nous ne transmettons aucune donnée financière ou personnelle issue de l’application</b>.</li>
-<li>Là où la loi l’exige, nous demandons votre consentement ; vous pouvez le modifier ou désactiver les publicités dans Paramètres → Publicités. Les publicités nécessitent internet.</li>
+<li>Dans l’application mobile, nous affichons des publicités <b>Google AdMob</b> : une bannière en bas de <b>la plupart des écrans</b> (y compris les écrans de résultats), <b>sauf « Paramètres » et « Compte »</b>, où vos données, votre sauvegarde et vos choix de confidentialité sont gérés. Des publicités plein écran peuvent apparaître après certaines actions (retour des calculateurs, après l’export d’un rapport), avec un plafond quotidien et un délai minimum entre deux publicités. Vous pouvez, si vous le souhaitez, regarder une vidéo avec récompense qui coupe les publicités plein écran pendant 6 heures.</li>
+<li>Google collecte via ces publicités des données techniques (identifiant publicitaire, adresse IP, localisation approximative, données d’usage). <b>Nous ne transmettons aucune donnée financière ou personnelle issue de l’application</b> (salaire, budget, profil).</li>
+<li>Dans les régions qui exigent le consentement (UE, Royaume-Uni), une fenêtre de choix de Google s’affiche. Ailleurs, les publicités peuvent être personnalisées selon les réglages du compte Google de votre appareil. Vous pouvez revoir vos choix dans Paramètres → Publicités et dans les réglages Android (Google → Publicités) pour réinitialiser l’identifiant publicitaire ou désactiver la personnalisation. Les publicités nécessitent internet.</li>
 <li>La version web peut, si activée, afficher des publicités Google AdSense, uniquement après votre accord.</li>
 </ul>
 
-<h2>5. Ce que nous ne faisons pas</h2>
-<ul><li>Nous ne vendons pas vos données. Pas d’autre outil d’analyse ou de suivi (Firebase Analytics est désactivé). Aucun partage hors des prestataires cités (Google Firebase, AdMob).</li></ul>
+<h2>5. Autres services contactés par l’application</h2>
+<ul>
+<li>Les taux de change sont récupérés auprès de <span dir="ltr">open.er-api.com</span>, les cours de l’or et de l’argent auprès de <span dir="ltr">api.gold-api.com</span>, et les titres du blog auprès de <span dir="ltr">rateb.ma</span>. Ces requêtes partent de votre appareil ; ces services voient seulement votre adresse IP et l’heure de la requête, et <b>nous ne leur envoyons aucune de vos données</b>.</li>
+<li>Si vous choisissez la connexion avec Google dans la version web, le script de connexion de Google (Google Identity Services) est chargé.</li>
+</ul>
 
-<h2>6. Vos droits</h2>
-<p>Selon la loi 09-08 (et le RGPD si vous êtes dans l’UE), vous disposez des droits d’information, d’accès, de rectification, d’opposition et de suppression. Vous pouvez supprimer votre compte et votre sauvegarde depuis l’application : <b>Paramètres → Compte → Supprimer le compte et la sauvegarde</b>, ou en écrivant à k.foullan@gmail.com. Instructions : https://celiareem7-lab.github.io/rateb-legal/delete-account.html. Vous pouvez aussi saisir la CNDP.</p>
+<h2>6. Autorisations (Android)</h2>
+<ul>
+<li>L’application demande : internet, l’état du réseau et les notifications (facultatives, pour des rappels créés sur votre appareil et jamais envoyés à un serveur). Elle utilise aussi l’empreinte digitale (facultative, pour verrouiller l’application ; la vérification est faite par Android et nous n’y avons jamais accès) et l’identifiant publicitaire utilisé par AdMob (voir la section Publicités). Elle <b>ne demande pas</b> la localisation, les contacts, l’appareil photo ni le micro.</li>
+<li>Le bouton « Envoyer un avis » ouvre votre application de messagerie pour écrire à celiareem7@gmail.com : rien n’est envoyé sans votre action.</li>
+<li>La sauvegarde automatique d’Android (Google Drive) est désactivée : vos données ne sont copiées dans le cloud de Google que si vous activez vous-même la sauvegarde chiffrée liée à votre compte.</li>
+</ul>
 
-<h2>7. Durée de conservation</h2>
+<h2>7. Ce que nous ne faisons pas</h2>
+<ul><li>Nous ne vendons pas vos données. Pas d’outil d’analyse ou de suivi qui nous soit propre (Firebase Analytics est désactivé). Aucun partage hors des prestataires cités plus haut (Google Firebase, AdMob).</li></ul>
+
+<h2>8. Vos droits</h2>
+<p>Selon la loi 09-08 (et le RGPD si vous êtes dans l’UE), vous disposez des droits d’information, d’accès, de rectification, d’opposition et de suppression. Vous pouvez supprimer votre compte et votre sauvegarde depuis l’application : <b>Paramètres → Compte → Supprimer le compte et la sauvegarde</b>, ou en écrivant à celiareem7@gmail.com. Instructions : <a href="https://rateb.ma/legal/delete-account.html">https://rateb.ma/legal/delete-account.html</a>. Vous pouvez aussi saisir la Commission nationale de contrôle de la protection des données à caractère personnel (CNDP).</p>
+
+<h2>9. Durée de conservation</h2>
 <p>Le compte et la sauvegarde chiffrée sont conservés jusqu’à leur suppression. À la suppression du compte, la sauvegarde cloud est effacée immédiatement. Vos données sur votre téléphone restent chez vous.</p>
 
-<h2>8. Sécurité</h2>
+<h2>10. Sécurité</h2>
 <p>Connexions chiffrées (HTTPS). Sauvegarde chiffrée sur l’appareil avant l’envoi. Règles de base de données : chaque utilisateur n’accède qu’à sa propre sauvegarde.</p>
 
-<h2>9. Enfants</h2>
-<p>L’application ne s’adresse pas aux moins de 16 ans et ne collecte pas sciemment leurs données.</p>
+<h2>11. Enfants</h2>
+<p>L’application s’adresse aux personnes de 18 ans et plus et ne collecte pas sciemment de données sur des mineurs.</p>
 
-<h2>10. Avertissement important</h2>
-<div class="note">Les chiffres sont indicatifs : ils reposent sur des barèmes issus d’un simulateur public en ligne, pas d’une source officielle ; le secteur privé s’appuie sur des sources officielles pour 2025. Vérifiez toujours avec votre bulletin de paie. L’application ne fournit pas de conseil financier, juridique ou religieux (zakat).</div>
+<h2>12. Avertissement important</h2>
+<div class="note">Rateb est une application indépendante, non affiliée à une entité gouvernementale. Les chiffres sont indicatifs et ne constituent pas un document officiel ; ils reposent sur les règles de 2026 détaillées, avec leurs références officielles, dans la <a href="sources.html#fr">page Sources et avertissement</a>. Les tableaux de salaires du secteur public ont été repris d’un simulateur non officiel qui s’appuie, à notre connaissance, sur des données officielles publiées : vérifiez-les avec le simulateur officiel. Vérifiez toujours avec votre bulletin de paie. L’application ne fournit pas de conseil financier, juridique ou religieux (zakat).</div>
 
-<h2>11. Modifications</h2>
+<h2>13. Modifications</h2>
 <p>Nous pouvons modifier cette politique ; la date ci-dessus sera mise à jour et vous serez informé dans l’application en cas de changement important.</p>
 </section>
 
@@ -126,46 +152,59 @@
 <p>Rateb is a salary and personal-finance tool. This page explains plainly what stays on your phone, what is sent, and why.</p>
 
 <h2>1. Who we are</h2>
-<p>Data controller: <b>Khalid Foullan</b>, Agadir, Morocco. Contact: <b>k.foullan@gmail.com</b>. Registration with Morocco's data-protection authority (CNDP, law 09-08): no. <b>declaration in progress / en cours / قيد التصريح</b>.</p>
+<p>Data controller: <b>Khalid Foullan</b>, Agadir, Morocco. Contact: <b>celiareem7@gmail.com</b>.</p>
 
 <h2>2. What stays only on your phone (guest mode)</h2>
-<p>Without an account, everything you enter — corps, grade, step, salary, transactions and budget, assets, liabilities and goals, calculation history and settings — is stored <b>on your device only</b> and is not sent to us. You can export it to a file or erase it at any time (Profile &amp; settings).</p>
+<p>Without an account, everything you enter — corps, grade, step, salary, transactions and budget, assets, liabilities and goals, calculation history and settings — is stored <b>on your device only</b> (in the web version: in your browser's storage) and is not sent to us. You can export it to a file or erase it at any time (Profile &amp; settings).</p>
 
 <h2>3. Account and cloud backup (optional)</h2>
 <ul>
 <li>When you create an account (email and password, or a Google account) we keep your <b>email address</b>, an account identifier and, if Google provides it, your name. This service is run by <b>Google Firebase</b>.</li>
-<li>The backup is <b>encrypted on your phone</b> (AES-256-GCM) with a passphrase you choose; only the encrypted text is uploaded. <b>We do not have your passphrase and cannot read your financial data.</b> If you lose it, the backup cannot be recovered.</li>
+<li>The backup is <b>encrypted</b> (AES-256-GCM) before upload and tied to your account: being signed in is enough to get it back on any device. The key is derived from your account identifier, so it protects the data in transit and at rest but does not technically prevent the hosting provider from accessing it. We do not read or sell your data.</li>
 <li>The backup is stored on Google's servers (region: Europe (eur3)).</li>
 </ul>
 
 <h2>4. Ads</h2>
 <ul>
-<li>In the mobile app we show <b>Google AdMob</b> ads on discovery screens only (home, fields, calculators library). They <b>never appear</b> on the salary, budget, financial-overview, settings or calculator screens.</li>
-<li>Through these ads Google collects technical data (advertising ID, IP address, approximate location, usage data). <b>We pass no financial or personal data from the app</b> to the ads.</li>
-<li>Where the law requires it we ask for your consent; you can change it, or switch ads off, under Settings → Ads. Ads need internet and do not show offline.</li>
-<li>The web version may, if enabled, show Google AdSense ads, only after you agree.</li>
+<li>In the mobile app we show <b>Google AdMob</b> ads: a banner at the bottom of <b>most screens</b> (including result screens), <b>except “Settings” and “Account”</b>, where your data, backup and privacy choices are managed. Full-screen ads may appear after some actions (such as returning from the calculators or after exporting a report), with a daily cap and a minimum gap between two ads. You may also choose to watch a rewarded video that switches off full-screen ads for 6 hours.</li>
+<li>Through these ads Google collects technical data such as the advertising ID, IP address, approximate location and usage data. <b>We do not pass any financial or personal data from the app</b> (salary, budget, profile) to the ads.</li>
+<li>In regions that require consent (EU, UK) a Google choice dialog is shown. Elsewhere ads may be personalised according to the Google account settings on your device. You can review your choices in Settings → Ads and in Android settings (Google → Ads) to reset the advertising ID or turn personalisation off. Ads need an internet connection.</li>
+<li>The web version may, if enabled, show Google AdSense ads, only after your consent.</li>
 </ul>
 
-<h2>5. What we do not do</h2>
-<ul><li>We do not sell your data. No other analytics or tracking tools (Firebase Analytics is off). No sharing beyond the providers named above (Google Firebase, AdMob).</li></ul>
+<h2>5. Other services the app contacts</h2>
+<ul>
+<li>Exchange rates are fetched from <span dir="ltr">open.er-api.com</span>, gold and silver prices from <span dir="ltr">api.gold-api.com</span>, and blog headlines from <span dir="ltr">rateb.ma</span>. These requests are sent from your device; those services see only your IP address and the time of the request, and <b>we send them none of your data</b>.</li>
+<li>If you choose to sign in with Google in the web version, Google's sign-in script (Google Identity Services) is loaded.</li>
+</ul>
 
-<h2>6. Your rights</h2>
-<p>Under law 09-08 (and the GDPR if you are in the EU) you have the rights to be informed, to access, correct, object and delete. You can delete your account and cloud backup inside the app: <b>Settings → Account → Delete account and cloud backup</b>, or by emailing k.foullan@gmail.com. Instructions: https://celiareem7-lab.github.io/rateb-legal/delete-account.html. You may also complain to the CNDP.</p>
+<h2>6. Permissions (Android)</h2>
+<ul>
+<li>The app asks for: internet, network state and notifications (optional, for reminders created on your device and never sent to a server). It also uses the fingerprint sensor (optional, to lock the app; Android checks it and we never get access to it) and the advertising ID used by AdMob (see the Ads section). It <b>does not ask</b> for location, contacts, camera or microphone.</li>
+<li>The “Send feedback” button opens your mail app to write to celiareem7@gmail.com: nothing is sent unless you send it.</li>
+<li>Android’s automatic backup (Google Drive) is turned off: your data is copied to Google’s cloud only if you turn on the encrypted backup tied to your account yourself.</li>
+</ul>
 
-<h2>7. Retention</h2>
-<p>The account and the encrypted backup are kept until you delete them. Deleting the account removes the cloud backup immediately. Your data on your phone stays with you.</p>
+<h2>7. What we do not do</h2>
+<ul><li>We do not sell your data. We run no analytics or tracking tools of our own (Firebase Analytics is disabled). We share nothing with anyone other than the providers named above (Google Firebase, AdMob).</li></ul>
 
-<h2>8. Security</h2>
-<p>Encrypted connections (HTTPS). Backup encrypted on the device before upload. Database rules let each user reach only their own backup.</p>
+<h2>8. Your rights</h2>
+<p>Under law 09-08 (and the GDPR if you are in the EU) you have the right to be informed, to access, rectify, object and delete. You can delete your account and cloud backup from the app: <b>Settings → Account → Delete account and cloud backup</b>, or by writing to celiareem7@gmail.com. Deletion instructions: <a href="https://rateb.ma/legal/delete-account.html">https://rateb.ma/legal/delete-account.html</a>. You may also complain to the National Commission for the Control of Personal Data Protection (CNDP).</p>
 
-<h2>9. Children</h2>
-<p>The app is not directed at people under 16 and does not knowingly collect their data.</p>
+<h2>9. Retention</h2>
+<p>We keep the account and the encrypted backup until you delete them. When you delete the account, the cloud backup is deleted immediately. Your data on your phone stays with you.</p>
 
-<h2>10. Important notice about the calculations</h2>
-<div class="note">Figures are estimates based on tables taken from a public online simulator, not an official source; private-sector results use official sources for 2025. Always check against your payslip. The app does not give financial, legal or religious (zakat) advice.</div>
+<h2>10. Security</h2>
+<p>Connections are encrypted (HTTPS). The backup is encrypted on the device before upload. Database rules let each user access only their own backup.</p>
 
-<h2>11. Changes</h2>
-<p>We may update this policy; the date above will change and we will tell you in the app about any significant change.</p>
+<h2>11. Children</h2>
+<p>The app is intended for people aged 18 and over and does not knowingly collect data about minors.</p>
+
+<h2>12. Important notice about the calculations</h2>
+<div class="note">Rateb is an independent app, not affiliated with any government entity. Figures are estimates and not an official document; they rely on the 2026 rules detailed, with their official references, on the <a href="sources.html#en">Sources and disclaimer page</a>. Public-sector pay tables were taken from an unofficial simulator that relies, to our knowledge, on published official data: check them with the official simulator. Always check against your payslip. The app does not give financial, legal or religious advice (zakat).</div>
+
+<h2>13. Changes</h2>
+<p>We may change this policy; we will update the date above and tell you in the app of any material change.</p>
 </section>
 
 <script>
